@@ -1,0 +1,6 @@
+{
+  "name": "GGLRR — Global Government Leaders Responsibility Report",
+  "description": "Multinational government accountability, leadership responsibility register, budget transparency, citizen reporting, and AI-assisted governance reporting platform founded by Nayituriki Emmanuel in Rwanda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
